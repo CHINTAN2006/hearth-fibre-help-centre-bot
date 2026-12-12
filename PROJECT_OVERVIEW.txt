@@ -1,0 +1,3 @@
+Hearth Fibre Help Centre Answer Bot
+Run: pip install -r requirements.txt && streamlit run app.py
+Main files: app.py, answer_bot.py, answers.csv, questions.csv, articles/ and README.md
